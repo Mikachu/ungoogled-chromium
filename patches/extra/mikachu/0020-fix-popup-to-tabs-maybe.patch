@@ -1,0 +1,24 @@
+From 6637be6d087a13976e2ebc5f21d76b5ee8450308 Mon Sep 17 00:00:00 2001
+From: Mikael Magnusson <mikachu@gmail.com>
+Date: Mon, 23 Nov 2026 17:49:50 +0100
+Subject: [PATCH] fix popup-to-tabs maybe
+
+---
+ chrome/browser/chrome_content_browser_client.cc | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/chrome/browser/chrome_content_browser_client.cc b/chrome/browser/chrome_content_browser_client.cc
+index 565bd580ba..c52b2f474b 100644
+--- a/chrome/browser/chrome_content_browser_client.cc
++++ b/chrome/browser/chrome_content_browser_client.cc
+@@ -3273,6 +3273,7 @@ void ChromeContentBrowserClient::AppendExtraCommandLineSwitches(
+         switches::kEnableExperimentalWebAssemblyFeatures,
+         embedder_support::kOriginTrialDisabledFeatures,
+         embedder_support::kOriginTrialPublicKey,
++        "popups-to-tabs",
+         switches::kReaderModeHeuristics,
+         sync_tab_context::kTabContextAllowedOriginSwitch,
+         translate::switches::kTranslateSecurityOrigin,
+-- 
+2.38.1
+
